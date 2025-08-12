@@ -1,0 +1,9 @@
+<h2>Lista de Clientes</h2>
+<ul>
+  <li *ngFor="let cliente of clientes" (click)="selecionarCliente(cliente)">
+    {{ cliente.nome }} - {{ cliente.email }}
+  </li>
+</ul>
+
+<!-- Comunicação com o componente filho -->
+<app-detalhe-cliente [cliente]="clienteSelecionado"></app-detalhe-cliente>
